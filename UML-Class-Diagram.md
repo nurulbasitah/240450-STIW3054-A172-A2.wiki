@@ -1,3 +1,3 @@
 > # UML Class Diagram
 ***
-![](https://imgur.com/a/xxB3qNz)
+![](https://i.imgur.com/nNeaC03.png)
